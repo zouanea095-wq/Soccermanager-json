@@ -1,0 +1,202 @@
+{
+  "ClubData": [
+    {
+      "ID": 9999,
+      "Name": "Jabegotes City",
+      "ShortName": "JBC",
+      "ImageURL": "https://tuurl.com/jabegotescity.png",
+      "Stadium": "Jabegotes Arena",
+      "Country": "España",
+      "League": "Regional",
+      "Overall": 66
+    }
+  ],
+  "PlayerData": [
+    {
+      "ID": 9001,
+      "Forename": "Pablo",
+      "Position": "GK",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/xTWRywv.jpeg",
+      "Role": "Starter",
+      "OVR": 67,
+      "GKStats": {
+        "DIV": 70,
+        "REF": 68,
+        "HAN": 72,
+        "KIC": 65,
+        "POS": 69
+      }
+    },
+    {
+      "ID": 9002,
+      "Forename": "David",
+      "Position": "RB",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/qu9uHwJ.jpeg",
+      "Role": "Starter",
+      "OVR": 66,
+      "Stats": {
+        "PAC": 72,
+        "SHO": 55,
+        "PAS": 63,
+        "DRI": 64,
+        "DEF": 67,
+        "PHY": 65
+      }
+    },
+    {
+      "ID": 9003,
+      "Forename": "Antonio",
+      "Position": "CB",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/AAMOyqF.jpeg",
+      "Role": "Starter",
+      "OVR": 68,
+      "Stats": {
+        "PAC": 60,
+        "SHO": 45,
+        "PAS": 58,
+        "DRI": 55,
+        "DEF": 72,
+        "PHY": 74
+      }
+    },
+    {
+      "ID": 9004,
+      "Forename": "Javi",
+      "Position": "CB",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/aBdRSOl.jpeg",
+      "Role": "Starter",
+      "OVR": 67,
+      "Stats": {
+        "PAC": 62,
+        "SHO": 48,
+        "PAS": 60,
+        "DRI": 57,
+        "DEF": 71,
+        "PHY": 72
+      }
+    },
+    {
+      "ID": 9005,
+      "Forename": "Alba",
+      "Position": "LB",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/Sybi2t9.jpeg",
+      "Role": "Starter",
+      "OVR": 66,
+      "Stats": {
+        "PAC": 70,
+        "SHO": 50,
+        "PAS": 62,
+        "DRI": 66,
+        "DEF": 65,
+        "PHY": 60
+      }
+    },
+    {
+      "ID": 9006,
+      "Forename": "Pedro",
+      "Position": "CDM",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/le6MFsz.jpeg",
+      "Role": "Starter",
+      "OVR": 69,
+      "Stats": {
+        "PAC": 65,
+        "SHO": 58,
+        "PAS": 70,
+        "DRI": 66,
+        "DEF": 71,
+        "PHY": 73
+      }
+    },
+    {
+      "ID": 9007,
+      "Forename": "Azeddine",
+      "Position": "CM",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/Wa6IGGZ.jpeg",
+      "Role": "Starter",
+      "OVR": 68,
+      "Stats": {
+        "PAC": 68,
+        "SHO": 62,
+        "PAS": 71,
+        "DRI": 70,
+        "DEF": 63,
+        "PHY": 66
+      }
+    },
+    {
+      "ID": 9008,
+      "Forename": "Rubén",
+      "Position": "CM",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/mv1xVvZ.jpeg",
+      "Role": "Starter",
+      "OVR": 67,
+      "Stats": {
+        "PAC": 67,
+        "SHO": 60,
+        "PAS": 70,
+        "DRI": 69,
+        "DEF": 62,
+        "PHY": 65
+      }
+    },
+    {
+      "ID": 9009,
+      "Forename": "Luis",
+      "Position": "LW",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/D3xmfAt.jpeg",
+      "Role": "Starter",
+      "OVR": 70,
+      "Stats": {
+        "PAC": 78,
+        "SHO": 69,
+        "PAS": 66,
+        "DRI": 74,
+        "DEF": 40,
+        "PHY": 62
+      }
+    },
+    {
+      "ID": 9010,
+      "Forename": "Dani",
+      "Position": "ST",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/yloPTAD.png",
+      "Role": "Starter",
+      "OVR": 71,
+      "Stats": {
+        "PAC": 74,
+        "SHO": 75,
+        "PAS": 60,
+        "DRI": 70,
+        "DEF": 40,
+        "PHY": 72
+      }
+    },
+    {
+      "ID": 9011,
+      "Forename": "Neidas",
+      "Position": "RW",
+      "Age": 18,
+      "ImageURL": "https://i.imgur.com/ARirZFj.png",
+      "Role": "Starter",
+      "OVR": 70,
+      "Stats": {
+        "PAC": 80,
+        "SHO": 68,
+        "PAS": 65,
+        "DRI": 75,
+        "DEF": 45,
+        "PHY": 60
+      }
+    }
+  ]
+}
